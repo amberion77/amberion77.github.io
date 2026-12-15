@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>护士叫得真瑵_护理服务体验_专业护士团队</title>
+<meta name="description" content="护士叫得真瑵品牌官网，专注专业护理服务与护士团队建设，提供居家护理、康复陪护、健康咨询与护理培训，用心回应每一次呼唤。">
+<meta name="keywords" content="护士叫得真瑵,护理服务,专业护士,居家护理,康复陪护">
+<meta name="theme-color" content="#1f6f8b">
+<link rel="canonical" href="https://www.hushijiaodezhenxuan.example/">
+<style>
+  :root{
+    --brand:#1f6f8b;
+    --brand-deep:#134c60;
+    --brand-soft:#e3f0f4;
+    --accent:#e08a52;
+    --accent-soft:#fbeadd;
+    --ink:#17313a;
+    --ink-2:#3f5a63;
+    --line:#d6e3e7;
+    --bg:#f6fafb;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(19,76,96,.10);
+    --shadow-lg:0 14px 40px rgba(19,76,96,.16);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+  h1{font-size:clamp(1.6rem,4.2vw,2.6rem);}
+  h2{font-size:clamp(1.35rem,3vw,1.9rem);}
+  h3{font-size:clamp(1.08rem,2.1vw,1.28rem);}
+  p{margin:0 0 1em;}
+  .lead{font-size:1.06rem;color:var(--ink-2);}
+  .eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--brand);font-weight:700;margin-bottom:.5em;}
+
+  /* 顶部条 & 导航 */
+  .topbar{background:var(--brand-deep);color:#dff0f5;font-size:.82rem;}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap;}
+  .topbar span{opacity:.92;}
+  header.site-head{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+  .nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+  .logo{font-size:1.28rem;font-weight:800;color:var(--brand-deep);letter-spacing:.02em;display:flex;align-items:center;gap:9px;}
+  .logo:hover{text-decoration:none;color:var(--brand);}
+  .logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;flex:0 0 auto;}
+  nav.main-nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main-nav a{display:block;padding:8px 12px;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:600;}
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+  .nav-tools{display:flex;align-items:center;gap:10px;}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 22px;border-radius:999px;border:1px solid transparent;font-weight:700;font-size:.95rem;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s;}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,139,.28);}
+  .btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none;}
+  .btn-accent{background:var(--accent);color:#3a1d08;}
+  .btn-accent:hover{background:#cf7a41;color:#2c1505;transform:translateY(-2px);text-decoration:none;}
+  .nav-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 11px;cursor:pointer;}
+  .nav-toggle span{display:block;width:22px;height:2px;background:var(--brand-deep);margin:4px 0;border-radius:2px;transition:.2s;}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#eaf5f8 0%,#f6fafb 55%,#fdf2ea 100%);}
+  .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(31,111,139,.16),transparent 68%);}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center;padding:64px 0 72px;position:relative;z-index:1;}
+  .hero h1{margin-bottom:.45em;}
+  .hero h1 .hl{color:var(--brand);}
+  .hero .lead{max-width:38em;}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 18px;}
+  .hero-meta{display:flex;gap:22px;flex-wrap:wrap;color:var(--ink-2);font-size:.9rem;}
+  .hero-meta strong{color:var(--brand-deep);font-size:1.3rem;display:block;line-height:1.2;}
+  .hero-figure{position:relative;}
+  .hero-figure img{border-radius:20px;box-shadow:var(--shadow-lg);}
+  .hero-badge{position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;font-size:.88rem;max-width:240px;}
+  .hero-badge .pulse{width:10px;height:10px;border-radius:50%;background:#3aa76d;box-shadow:0 0 0 5px rgba(58,167,109,.18);}
+
+  /* 通用 section */
+  section{padding:64px 0;}
+  .sec-head{max-width:760px;margin-bottom:36px;}
+  .grid{display:grid;gap:22px;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;}
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd8e0;}
+  .card h3{margin-bottom:.5em;color:var(--brand-deep);}
+  .card p:last-child{margin-bottom:0;}
+  .icon-chip{width:46px;height:46px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:800;margin-bottom:14px;}
+  .tint-band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+  /* 数据条 */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;background:var(--brand-deep);color:#eaf5f8;border-radius:18px;padding:30px 26px;box-shadow:var(--shadow-lg);}
+  .stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#fff;line-height:1.15;}
+  .stat span{font-size:.88rem;opacity:.86;}
+
+  /* 筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;}
+  .chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:8px 18px;font-size:.9rem;font-weight:600;cursor:pointer;transition:.18s;}
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap;}
+  .search-box input{flex:1 1 240px;padding:12px 16px;border-radius:12px;border:1px solid var(--line);font-size:1rem;background:#fff;color:var(--ink);}
+  .search-box input:focus{outline:3px solid rgba(224,138,82,.5);outline-offset:0;border-color:var(--accent);}
+  .no-result{display:none;padding:18px;background:var(--accent-soft);border-radius:12px;color:#7a3d10;font-weight:600;}
+  .no-result.show{display:block;}
+
+  /* 服务卡图 */
+  .svc{overflow:hidden;padding:0;display:flex;flex-direction:column;}
+  .svc img{height:190px;object-fit:cover;width:100%;}
+  .svc-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1;}
+  .tag{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.06em;background:var(--accent-soft);color:#8a4a17;border-radius:999px;padding:4px 12px;margin-bottom:12px;align-self:flex-start;}
+  .svc-actions{margin-top:auto;padding-top:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+  .link-btn{background:none;border:none;padding:0;font:inherit;font-weight:700;color:var(--brand);cursor:pointer;}
+  .link-btn:hover{text-decoration:underline;color:var(--brand-deep);}
+  .fav[aria-pressed="true"]{color:var(--accent);}
+  .fav[aria-pressed="true"]::before{content:"★ ";}
+  .fav::before{content:"☆ ";}
+
+  /* 时间线 */
+  .timeline{position:relative;margin:0;padding:0 0 0 26px;list-style:none;border-left:3px solid var(--brand-soft);}
+  .timeline li{position:relative;padding:0 0 26px 18px;}
+  .timeline li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #fff,0 0 0 6px var(--brand-soft);}
+  .timeline h3{margin-bottom:.25em;font-size:1.05rem;}
+  .timeline .when{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;}
+  .faq-q{width:100%;text-align:left;background:none;border:none;padding:18px 52px 18px 20px;font:inherit;font-weight:700;color:var(--brand-deep);cursor:pointer;position:relative;}
+  .faq-q::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--brand);line-height:1;transition:transform .2s;}
+  .faq-q[aria-expanded="true"]::after{content:"−";}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;color:var(--ink-2);}
+  .faq-a.open{padding-bottom:18px;}
+
+  /* 评价 */
+  .quote{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:24px;box-shadow:var(--shadow);}
+  .quote .stars{color:#d98324;letter-spacing:.14em;margin-bottom:10px;}
+  .quote footer{margin-top:14px;font-size:.88rem;color:var(--ink-2);font-weight:600;}
+  .like-row{display:flex;gap:14px;align-items:center;margin-top:12px;flex-wrap:wrap;}
+  .like-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:.86rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.18s;}
+  .like-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .like-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+
+  /* CTA 区 */
+  .cta-band{background:linear-gradient(120deg,var(--brand) 0%,var(--brand-deep) 100%);color:#eaf5f8;border-radius:20px;padding:46px 34px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center;box-shadow:var(--shadow-lg);}
+  .cta-band h2{color:#fff;margin-bottom:.35em;}
+  .cta-band p{color:#d5e9ef;margin-bottom:0;}
+  .cta-band .actions{display:flex;flex-direction:column;gap:12px;}
+  .cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+  .cta-band .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+
+  /* 视频/资讯条 */
+  .info-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;list-style:none;margin:0;padding:0;}
+  .info-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;transition:.2s;}
+  .info-list li:hover{border-color:#bcd8e0;box-shadow:var(--shadow);}
+  .info-list .date{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.06em;display:block;margin-bottom:6px;}
+  .info-list strong{color:var(--brand-deep);}
+
+  /* 页脚 */
+  footer.site-foot{background:#0f2f3b;color:#c7dee5;padding:52px 0 26px;margin-top:20px;}
+  footer.site-foot a{color:#e2f1f5;}
+  footer.site-foot a:hover{color:#fff;}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:30px;}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8em;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.92rem;}
+  .foot-grid li{margin-bottom:8px;}
+  .foot-brand{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:10px;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.84rem;color:#9fc1cb;}
+  .foot-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;}
+
+  /* 浮动按钮 */
+  .float-stack{position:fixed;right:16px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:10px;}
+  .float-btn{width:46px;height:46px;border-radius:50%;border:none;background:#fff;color:var(--brand-deep);box-shadow:var(--shadow-lg);cursor:pointer;font-size:1.1rem;font-weight:800;display:flex;align-items:center;justify-content:center;transition:.2s;}
+  .float-btn:hover{background:var(--brand);color:#fff;transform:translateY(-3px);}
+  #toTop{opacity:0;visibility:hidden;}
+  #toTop.show{opacity:1;visibility:visible;}
+
+  /* Toast */
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#0f2f3b;color:#fff;padding:12px 22px;border-radius:999px;font-size:.92rem;font-weight:600;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:80;}
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 弹窗 */
+  .modal-mask{position:fixed;inset:0;background:rgba(10,35,44,.55);display:flex;align-items:center;justify-content:center;padding:20px;z-index:90;opacity:0;visibility:hidden;transition:.24s;}
+  .modal-mask.show{opacity:1;visibility:visible;}
+  .modal-box{background:#fff;border-radius:18px;max-width:560px;width:100%;padding:30px;box-shadow:var(--shadow-lg);position:relative;max-height:86vh;overflow:auto;}
+  .modal-box h3{color:var(--brand-deep);padding-right:34px;}
+  .modal-close{position:absolute;right:14px;top:14px;border:none;background:var(--brand-soft);color:var(--brand-deep);width:34px;height:34px;border-radius:50%;font-size:1.1rem;cursor:pointer;line-height:1;}
+  .modal-close:hover{background:var(--accent-soft);color:#8a4a17;}
+  .modal-box textarea,.modal-box input[type="text"]{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 14px;font:inherit;margin-bottom:12px;color:var(--ink);}
+  .modal-box textarea{min-height:100px;resize:vertical;}
+
+  /* 响应式断点 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:32px;padding:48px 0 56px;}
+    .hero-figure{order:-1;max-width:560px;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta-band{grid-template-columns:1fr;padding:38px 26px;}
+    section{padding:52px 0;}
+  }
+  @media (max-width:768px){
+    body{font-size:15.5px;}
+    .nav-toggle{display:block;}
+    nav.main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .28s ease;}
+    nav.main-nav.open{max-height:520px;}
+    nav.main-nav ul{flex-direction:column;gap:2px;padding:12px 16px 18px;}
+    nav.main-nav a{padding:12px 14px;}
+    .nav-row{position:relative;}
+    .nav-tools .btn-primary{display:none;}
+    .grid-3,.grid-2,.info-list{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr 1fr;padding:24px 18px;}
+    .hero-badge{position:static;margin-top:16px;max-width:none;}
+    .foot-grid{grid-template-columns:1fr;gap:24px;}
+    .svc img{height:170px;}
+    .timeline{padding-left:18px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>护士叫得真瑵 · 用心回应每一次呼唤</span>
+    <span>服务咨询 400-860-2026 · 每周七天 08:00–21:00</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>护士叫得真瑵</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">护理服务</a></li>
+        <li><a href="#team">护士团队</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#news">护理资讯</a></li>
+        <li><a href="#voices">用户声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn btn-primary" href="#contact">预约护理</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">专业护理服务品牌</span>
+        <h1 id="hero-title">护士叫得<span class="hl">真瑵</span>：让每一次呼唤都有回应</h1>
+        <p class="lead">护士叫得真瑵专注居家护理、康复陪护与健康咨询，用规范的流程、稳定的团队和细致的沟通，把专业护理送到需要的人身边。无论是术后照护、长期慢病管理，还是日常健康陪护，护士叫得真瑵都以耐心与专业回应每一位家人的需要。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#services">查看护理服务</a>
+          <a class="btn btn-ghost" href="#contact">咨询护理方案</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>7×12</strong>小时响应机制</div>
+          <div><strong>260+</strong>名合作护士</div>
+          <div><strong>6.8万</strong>次上门护理记录</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=70" alt="护士叫得真瑵的专业护士在护理站整理护理记录并准备上门护理用品" width="900" height="600" loading="eager">
+        <figcaption class="hero-badge"><span class="pulse" aria-hidden="true"></span><span>护士叫得真瑵值班团队正在线</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section id="services" aria-labelledby="services-title" class="tint-band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">核心服务</span>
+        <h2 id="services-title">围绕家庭场景的护理服务方案</h2>
+        <p class="lead">护士叫得真瑵把护理服务拆解为可预约、可评估、可追踪的模块，让家人清楚知道每一步在做什么。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="text" id="svcSearch" placeholder="输入关键词筛选护理服务，如“术后”“慢病”" aria-label="筛选护理服务">
+        <button class="chip active" type="button" data-filter="all" aria-pressed="true">全部服务</button>
+        <button class="chip" type="button" data-filter="居家" aria-pressed="false">居家护理</button>
+        <button class="chip" type="button" data-filter="康复" aria-pressed="false">康复陪护</button>
+        <button class="chip" type="button" data-filter="慢病" aria-pressed="false">慢病管理</button>
+      </div>
+      <p class="no-result" id="noResult">暂未找到匹配的护理服务，换一个关键词试试，或直接咨询护士叫得真瑵客服。</p>
+
+      <div class="grid grid-3" id="svcGrid">
+        <article class="card svc" data-keywords="居家 日常 基础护理 上门">
+          <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=700&q=70" alt="护士叫得真瑵护士为居家老人测量血压并记录基础护理数据" loading="lazy" width="700" height="460">
+          <div class="svc-body">
+            <span class="tag">居家护理</span>
+            <h3>居家基础护理</h3>
+            <p>上门完成生命体征测量、用药提醒、皮肤与管道护理等基础项目，护士叫得真瑵提供固定护士与护理记录，让家属随时了解护理进展。</p>
+            <div class="svc-actions">
+              <button class="link-btn fav" type="button" aria-pressed="false" data-name="居家基础护理">收藏</button>
+              <button class="link-btn js-detail" type="button" data-name="居家基础护理" data-desc="包含生命体征测量、用药提醒、皮肤护理、管道护理与护理记录，护士叫得真瑵按周期上门，家属可通过护理记录了解每次服务内容。">了解详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card svc" data-keywords="术后 康复 陪护 出院">
+          <img src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=700&q=70" alt="护士叫得真瑵康复陪护护士协助术后康复者进行步态训练" loading="lazy" width="700" height="460">
+          <div class="svc-body">
+            <span class="tag">康复陪护</span>
+            <h3>术后康复陪护</h3>
+            <p>针对出院初期的康复阶段，护士叫得真瑵安排有康复经验的护士进行陪护与训练协助，衔接医院与家庭之间的护理空档。</p>
+            <div class="svc-actions">
+              <button class="link-btn fav" type="button" aria-pressed="false" data-name="术后康复陪护">收藏</button>
+              <button class="link-btn js-detail" type="button" data-name="术后康复陪护" data-desc="覆盖出院后康复陪护、活动协助、伤口观察、康复训练陪同与家属指导，护士叫得真瑵会根据评估结果安排护理频次。">了解详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card svc" data-keywords="慢病 血压 血糖 长期">
+          <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=700&q=70" alt="护士叫得真瑵慢病管理护士为居民讲解血糖监测与饮食记录方法" loading="lazy" width="700" height="460">
+          <div class="svc-body">
+            <span class="tag">慢病管理</span>
+            <h3>慢病随访管理</h3>
+            <p>围绕血压、血糖等指标建立随访档案，护士叫得真瑵按周期提醒测量、记录数据，并协助家属与医生沟通复查安排。</p>
+            <div class="svc-actions">
+              <button class="link-btn fav" type="button" aria-pressed="false" data-name="慢病随访管理">收藏</button>
+              <button class="link-btn js-detail" type="button" data-name="慢病随访管理" data-desc="为慢病人群建立随访档案，包含指标测量、饮食运动建议、复查提醒与家属沟通，护士叫得真瑵按月输出护理小结。">了解详情</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card svc" data-keywords="居家 夜间 陪护 值守">
+          <img src="https://images.unsplash.com/photo-1516841273335-e39b37888115?auto=format&fit=crop&w=700&q=70" alt="护士叫得真瑵夜间陪护护士在家庭环境中查看护理交接记录" loading="lazy" width="700" height="460">
+          <div class="svc-body">
+            <span class="tag">居家护理</span>
+            <h3>夜间陪护值守</h3>
+            <p>为行动不便或需要夜间照看的长者提供陪护值守，护士叫得真瑵按家庭作息制定交接清单，减少家属的夜间负担。</p>
+            <div class="svc-actions">
+              <button class="link-btn fav" type="button" aria-pressed="false" data-name="夜间陪护值守">收藏</button>
+              <button class="link-btn js-detail" type="button" data-name="夜间陪护值守" data-desc="夜间陪护包含起身协助、睡眠观察、突发情况联络与次日交接记录，护士叫得真瑵在服务前会与家属确认照看重点。">了解详情</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section id="team" aria-labelledby="team-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">护士团队</span>
+        <h2 id="team-title">护士叫得真瑵如何选拔与培养护理人员</h2>
+        <p class="lead">护理服务的质量取决于人。护士叫得真瑵建立了从资质审核、情景考核到随访复盘的人才机制，让“叫得应”背后有真实的专业支撑。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="icon-chip" aria-hidden="true">01</div>
+          <h3>资质与背景核验</h3>
+          <p>所有入驻护士需提交执业资质与从业经历材料，护士叫得真瑵进行核验与面谈，确认护理经验与服务场景匹配后再进入派单池。</p>
+        </div>
+        <div class="card">
+          <div class="icon-chip" aria-hidden="true">02</div>
+          <h3>情景化沟通训练</h3>
+          <p>护理不只是技术操作。护士叫得真瑵安排沟通情景训练，覆盖长者情绪安抚、家属疑问解答、突发状况上报等常见情境。</p>
+        </div>
+        <div class="card">
+          <div class="icon-chip" aria-hidden="true">03</div>
+          <h3>护理记录与复盘</h3>
+          <p>每次服务结束后，护士叫得真瑵要求护士完成护理记录并接受抽查复盘，把连续服务中的经验沉淀为可参考的护理建议。</p>
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top:34px;">
+        <div class="stat"><strong>260+</strong><span>合作护士与护理员</span></div>
+        <div class="stat"><strong>36</strong><span>项服务操作规范</span></div>
+        <div class="stat"><strong>98.4%</strong><span>服务完成率</span></div>
+        <div class="stat"><strong>4.9</strong><span>用户综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="process" class="tint-band" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">服务流程</span>
+        <h2 id="process-title">从咨询到回访，四步完成护理安排</h2>
+        <p class="lead">护士叫得真瑵把服务流程做成清晰的四步，每一步都有明确交付物，家属不再需要反复追问进度。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="when">第一步 · 需求沟通</span>
+          <h3>了解被照护者的真实情况</h3>
+          <p>通过电话或在线沟通，护士叫得真瑵了解年龄、行动能力、既往护理需求与家庭环境，初步判断适合的护理项目与频次。</p>
+        </li>
+        <li>
+          <span class="when">第二步 · 上门评估</span>
+          <h3>护士上门形成护理评估</h3>
+          <p>安排护士上门了解实际居住条件与照护重点，护士叫得真瑵基于评估输出护理项目清单、时间安排与注意事项。</p>
+        </li>
+        <li>
+          <span class="when">第三步 · 匹配护士</span>
+          <h3>按需求匹配固定护理人员</h3>
+          <p>根据护理项目、时间与沟通习惯，护士叫得真瑵匹配护理人员，并安排首次服务陪同，确认双方配合方式。</p>
+        </li>
+        <li>
+          <span class="when">第四步 · 记录与回访</span>
+          <h3>持续追踪护理效果</h3>
+          <p>服务过程形成护理记录，护士叫得真瑵定期回访家属，根据身体情况变化调整护理计划，必要时协调复查建议。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">护理资讯</span>
+        <h2 id="news-title">护理知识、团队动态与服务更新</h2>
+        <p class="lead">护士叫得真瑵定期整理护理一线的观察与经验，帮助家属在照护过程中少走弯路。</p>
+      </div>
+      <ul class="info-list">
+        <li>
+          <span class="date">2026-11-28</span>
+          <strong>出院后第一周的居家护理要点</strong>
+          <p>从伤口观察到活动协助，护士叫得真瑵梳理出院初期容易被忽略的护理细节，帮助家属把握观察节奏。</p>
+        </li>
+        <li>
+          <span class="date">2026-11-16</span>
+          <strong>慢病随访中的记录习惯</strong>
+          <p>护士叫得真瑵随访团队分享血压、血糖记录的小技巧，让每次复查沟通更有依据。</p>
+        </li>
+        <li>
+          <span class="date">2026-10-30</span>
+          <strong>夜间陪护如何做好交接</strong>
+          <p>护士叫得真瑵陪护小组总结夜间交接清单，减少信息遗漏，也让家属白天与夜间照护更连贯。</p>
+        </li>
+        <li>
+          <span class="date">2026-10-12</span>
+          <strong>护士叫得真瑵护理培训季回顾</strong>
+          <p>本季培训围绕沟通情景与规范操作展开，护士叫得真瑵整理了培训中的高频问题与经验小结。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 用户声音 -->
+  <section id="voices" class="tint-band" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">用户声音</span>
+        <h2 id="voices-title">家属如何评价护士叫得真瑵</h2>
+        <p class="lead">护理服务的价值，往往体现在一次及时的回应与一句耐心的解释里。</p>
+      </div>
+      <div class="grid grid-3">
+        <blockquote class="quote">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“父亲出院后家里没人懂护理，护士叫得真瑵的护士第一次上门就把注意事项讲得很清楚，我们心里踏实多了。”</p>
+          <footer>— 周女士 · 术后康复陪护</footer>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false" data-likes="42"><span aria-hidden="true">♥</span> 有用 <span class="like-count">42</span></button>
+          </div>
+        </blockquote>
+        <blockquote class="quote">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>“母亲血压记录一直断断续续，护士叫得真瑵的随访护士按月提醒，还帮我们整理复查时要问的问题，很细致。”</p>
+          <footer>— 李先生 · 慢病随访管理</footer>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false" data-likes="35"><span aria-hidden="true">♥</span> 有用 <span class="like-count">35</span></button>
+          </div>
+        </blockquote>
+        <blockquote class="quote">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <p>“夜间陪护最怕交接不清，护士叫得真瑵的交接清单做得比较细，第二天我们一看记录就知道晚上发生了什么。”</p>
+          <footer>— 陈先生 · 夜间陪护值守</footer>
+          <div class="like-row">
+            <button class="like-btn" type="button" aria-pressed="false" data-likes="28"><span aria-hidden="true">♥</span> 有用 <span class="like-count">28</span></button>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于护士叫得真瑵的护理服务</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">护士叫得真瑵的护士如何匹配？</button>
+        <div class="faq-a"><p>护士叫得真瑵会依据护理项目、服务时段、居住区域与沟通习惯进行匹配，首次服务可安排陪同确认。若家属希望更换护理人员，可通过服务记录页提交申请，护士叫得真瑵会重新协调。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">护理服务可以按次预约吗？</button>
+        <div class="faq-a"><p>可以。护士叫得真瑵支持单次预约与周期预约两种方式，术后康复初期通常建议连续安排，慢病随访可按月设定频次，具体方案以护理评估结果为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">服务过程中出现疑问如何处理？</button>
+        <div class="faq-a"><p>护士叫得真瑵设有服务响应通道，家属可在服务记录中留言或直接联系值班人员。涉及护理操作的疑问会由护理主管复核并回复，必要时调整护理计划。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">不同城市都能预约吗？</button>
+        <div class="faq-a"><p>护士叫得真瑵目前在多个城市设有服务团队，覆盖区域会随护理人员分布调整。提交需求后，客服会确认所在区域是否可以安排上门护理，并说明可选时段。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 联系 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">让护士叫得真瑵成为家里的护理后援</h2>
+          <p>留下需求，护士叫得真瑵的护理顾问会在工作时间内联系您，说明评估方式、服务内容与可安排时段。</p>
+          <div class="foot-actions">
+            <button class="btn btn-accent" type="button" id="openInquiry">提交护理需求</button>
+            <button class="btn btn-ghost" type="button" id="copyLink" style="background:transparent;border-color:rgba(255,255,255,.55);color:#fff;">复制页面链接</button>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-ghost" href="#services">返回服务列表</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">护士叫得真瑵</div>
+        <p>护士叫得真瑵专注居家护理、康复陪护与慢病随访，用规范流程与稳定团队回应每一次护理需求。护理服务以评估为起点，以记录与回访为闭环。</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#services">护理服务</a></li>
+          <li><a href="#team">护士团队</a></li>
+          <li><a href="#process">服务流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#news">护理资讯</a></li>
+          <li><a href="#voices">用户声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务热线：400-860-2026</li>
+          <li>服务时间：08:00–21:00</li>
+          <li><a href="#contact">在线提交护理需求</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 护士叫得真瑵 护理服务品牌 · 保留所有权利</span>
+      <span>本页面内容与护士叫得真瑵护理服务相关，仅作信息介绍</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-stack">
+  <button class="float-btn" type="button" id="toTop" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 详情弹窗 -->
+<div class="modal-mask" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="detailModal" aria-label="关闭弹窗">×</button>
+    <h3 id="detailTitle">护理服务详情</h3>
+    <p id="detailDesc">护士叫得真瑵护理服务详情。</p>
+    <p>如需进一步确认服务安排，可通过下方的需求提交入口留下联系方式，护士叫得真瑵会安排护理顾问跟进。</p>
+  </div>
+</div>
+
+<!-- 需求弹窗 -->
+<div class="modal-mask" id="inquiryModal" role="dialog" aria-modal="true" aria-labelledby="inquiryTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="inquiryModal" aria-label="关闭弹窗">×</button>
+    <h3 id="inquiryTitle">提交护理需求</h3>
+    <p>填写简要信息，护士叫得真瑵护理顾问将在工作时间内与您联系。</p>
+    <form id="inquiryForm">
+      <input type="text" id="inqName" placeholder="称呼，如：王女士" aria-label="称呼" required>
+      <input type="text" id="inqContact" placeholder="联系电话或微信" aria-label="联系方式" required>
+      <textarea id="inqNote" placeholder="简述护理需求，如术后康复陪护、慢病随访等" aria-label="护理需求描述"></textarea>
+      <button class="btn btn-primary" type="submit">提交需求</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "护士叫得真瑵",
+      "url": "https://www.hushijiaodezhenxuan.example/",
+      "description": "护士叫得真瑵专注居家护理、康复陪护与慢病随访，提供规范护理服务与固定护士匹配。",
+      "areaServed": "中国",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "400-860-2026",
+        "contactType": "customer service",
+        "availableLanguage": "zh-CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "护士叫得真瑵",
+      "url": "https://www.hushijiaodezhenxuan.example/",
+      "inLanguage": "zh-CN",
+      "description": "护士叫得真瑵品牌官网，介绍护理服务、护士团队、服务流程与护理资讯。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "护士叫得真瑵的护士如何匹配？",
+          "acceptedAnswer": {"@type": "Answer", "text": "护士叫得真瑵依据护理项目、服务时段、居住区域与沟通习惯匹配护士，首次服务可安排陪同确认。"}
+        },
+        {
+          "@type": "Question",
+          "name": "护理服务可以按次预约吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以，护士叫得真瑵支持单次预约与周期预约，具体方案以护理评估结果为准。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 服务搜索与标签筛选 */
+  var svcSearch = document.getElementById('svcSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#svcGrid .svc'));
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = svcSearch.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var matchText = q === '' || text.indexOf(q) !== -1;
+      var matchChip = activeFilter === 'all' || text.indexOf(activeFilter.toLowerCase()) !== -1;
+      var show = matchText && matchChip;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+  if(svcSearch){
+    svcSearch.addEventListener('input', applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      toast(pressed ? '已取消收藏' : '已加入收藏：' + btn.getAttribute('data-name'));
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var countEl = btn.querySelector('.like-count');
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      countEl.textContent = pressed ? base : (base + 1);
+    });
+  });
+
+  /* 弹窗通用 */
+  var detailModal = document.getElementById('detailModal');
+  var inquiryModal = document.getElementById('inquiryModal');
+  function openModal(m){ m.classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeModal(m){ m.classList.remove('show'); document.body.style.overflow = ''; }
+  document.querySelectorAll('.js-detail').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.getElementById('detailTitle').textContent = btn.getAttribute('data-name') + ' · 服务说明';
+      document.getElementById('detailDesc').textContent = btn.getAttribute('data-desc');
+      openModal(detailModal);
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      closeModal(document.getElementById(btn.getAttribute('data-close')));
+    });
+  });
+  [detailModal, inquiryModal].forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m){ closeModal(m); } });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModal(detailModal); closeModal(inquiryModal); }
+  });
+
+  document.getElementById('openInquiry').addEventListener('click', function(){ openModal(inquiryModal); });
+
+  document.getElementById('inquiryForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('inqName').value.trim();
+    var contact = document.getElementById('inqContact').value.trim();
+    if(!name || !contact){
+      toast('请填写称呼与联系方式');
+      return;
+    }
+    closeModal(inquiryModal);
+    e.target.reset();
+    toast('需求已提交，护士叫得真瑵将尽快联系您');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+        panel.classList.remove('open');
+      }else{
+        panel.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 30 + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
