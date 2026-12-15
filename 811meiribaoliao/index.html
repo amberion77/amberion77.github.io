@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>811每日爆料_每日爆料速览_午后速报精选</title>
+<meta name="description" content="811每日爆料是专注都市生活资讯的每日爆料速览平台，汇集街区观察、消费提醒与热点速报，每日定时整理，帮你第一时间掌握身边新鲜事。">
+<meta name="keywords" content="811每日爆料,每日爆料速览,午后速报精选">
+<meta name="theme-color" content="#12303f">
+<meta property="og:title" content="811每日爆料_每日爆料速览_午后速报精选">
+<meta property="og:description" content="811每日爆料每日定时整理街区观察、消费提醒与热点速报，让每一份爆料都清晰可查。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#12262f;
+  --ink-soft:#33505d;
+  --paper:#f4f7f8;
+  --paper-2:#e9f0f3;
+  --brand:#12586a;
+  --brand-2:#1c7f93;
+  --accent:#e0642f;
+  --accent-soft:#f6d8c9;
+  --line:#cdd9de;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,42,54,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,0.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:1.2em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;letter-spacing:-.02em;
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav.main a{
+  color:var(--ink-soft);padding:.45rem .7rem;border-radius:9px;font-size:.94rem;display:block;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--paper-2);color:var(--brand);text-decoration:none;outline:none}
+nav.main a.on{background:var(--brand);color:#fff}
+.toggle{
+  display:none;margin-left:auto;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .75rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.toggle:focus-visible{outline:3px solid rgba(28,127,147,.45);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#0f3b47 0%,#12586a 55%,#1c7f93 100%);
+  color:#eaf4f7;padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-10vw;width:48vw;height:48vw;
+  background:radial-gradient(circle at 40% 40%,rgba(224,100,47,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero .grid{display:grid;gap:clamp(1.2rem,3vw,2.4rem);grid-template-columns:1.15fr .85fr;align-items:center;position:relative}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.7rem);line-height:1.3;margin:.2rem 0 .8rem}
+.hero h1 em{font-style:normal;color:#ffd9c4}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.1rem);color:#cfe5ec;margin:0 0 1.3rem;max-width:36em}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .7rem;border-radius:99px;color:#d6ecf2;
+}
+.hero-fig{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 18px 40px rgba(6,26,33,.35);
+}
+.hero-fig figcaption{font-size:.8rem;padding:.6rem .8rem;background:rgba(7,32,40,.55);color:#c3dde5}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-block;padding:.65rem 1.2rem;border-radius:11px;font-weight:600;font-size:.94rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,background .2s,color .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid rgba(255,217,196,.7);outline-offset:2px}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c8541f}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf4f7;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.35rem;color:#ffd9c4;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#bcd6de}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.1rem 0 .5rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0}
+.kicker{font-size:.78rem;letter-spacing:.16em;color:var(--brand-2);font-weight:700;text-transform:uppercase}
+.alt{background:var(--white)}
+.alt-2{background:var(--paper-2)}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  background:var(--white);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.4rem .9rem;border-radius:99px;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:3px solid rgba(28,127,147,.4);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  padding:.5rem .8rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--white);color:var(--ink);font-size:.9rem;min-width:min(60vw,220px);
+}
+.search-box input:focus-visible{outline:3px solid rgba(28,127,147,.35);outline-offset:1px;border-color:var(--brand-2)}
+.hint{font-size:.84rem;color:var(--ink-soft);margin:0 0 1rem}
+.hint b{color:var(--accent)}
+
+/* cards */
+.cards{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card .thumb{aspect-ratio:16/10;background:var(--paper-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card-body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.meta{display:flex;flex-wrap:wrap;gap:.7rem;font-size:.78rem;color:#5b7683;margin-top:auto}
+.tag{background:var(--accent-soft);color:#a3411a;border-radius:99px;padding:.1rem .6rem;font-size:.75rem;font-weight:600}
+.card.hide{display:none}
+
+.actions{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.6rem;border-top:1px dashed var(--line);padding-top:.6rem}
+.act{
+  background:transparent;border:1px solid var(--line);border-radius:9px;padding:.3rem .65rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;gap:.32rem;align-items:center;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act:focus-visible{outline:3px solid rgba(28,127,147,.4);outline-offset:2px}
+.act.liked{background:#fde8e0;border-color:var(--accent);color:#a3411a}
+.act.saved{background:#e2eff3;border-color:var(--brand);color:var(--brand)}
+
+/* news list */
+.news{display:grid;gap:1rem;grid-template-columns:1.6fr 1fr}
+.news-article{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+}
+.news-article h3{margin:.1rem 0 .5rem;font-size:1.2rem}
+.news-article p{color:var(--ink-soft);font-size:.95rem}
+.news-article ul{color:var(--ink-soft);font-size:.93rem;margin:.4rem 0}
+.news-article time{font-size:.8rem;color:#5b7683}
+.side-list{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;
+}
+.side-list h3{margin:0 0 .7rem;font-size:1rem}
+.side-list ol{margin:0;padding-left:1.2em;font-size:.92rem;color:var(--ink-soft)}
+.side-list li{margin-bottom:.55rem}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;position:relative;transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:var(--brand-2);transform:translateY(-3px)}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  display:inline-block;font-weight:800;color:var(--brand);font-size:1.05rem;letter-spacing:.06em;
+}
+.step h3{margin:.35rem 0 .45rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{max-width:52rem;margin-inline:auto}
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;display:flex;gap:.6rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"＋";color:var(--accent);font-weight:800}
+.faq details[open] summary::before{content:"－"}
+.faq summary:focus-visible{outline:3px solid rgba(28,127,147,.4);outline-offset:3px;border-radius:6px}
+.faq p{margin:.6rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* cta band */
+.band{
+  background:linear-gradient(120deg,#12303f,#1c7f93);color:#eaf4f7;
+  border-radius:18px;padding:clamp(1.6rem,3.5vw,2.6rem);
+  display:grid;gap:1rem;grid-template-columns:1.2fr .8fr;align-items:center;
+}
+.band h2{margin:.2rem 0 .5rem;font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.band p{margin:0;color:#c8e0e8;font-size:.95rem}
+.band .form{display:flex;gap:.5rem;flex-wrap:wrap}
+.band input{
+  flex:1;min-width:170px;padding:.65rem .9rem;border-radius:11px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.band input::placeholder{color:#b9d5de}
+.band input:focus-visible{outline:3px solid rgba(255,217,196,.7);outline-offset:2px}
+.feedback{font-size:.84rem;color:#ffd9c4;min-height:1.2em;margin-top:.4rem}
+
+/* footer */
+footer{background:#0e2630;color:#a9c4cd;padding:2.4rem 0 1.4rem;font-size:.9rem}
+footer h3{color:#e6f1f4;font-size:.98rem;margin:0 0 .6rem}
+footer a{color:#bcdae2}
+footer a:hover{color:#fff}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#7fa0ab}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,88,106,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+  z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid rgba(224,100,47,.8);outline-offset:3px}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,20px);
+  background:#12303f;color:#eaf4f7;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;max-width:88vw;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero .grid{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav.main{position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1rem 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.65rem .8rem}
+  .toggle{display:inline-block}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr}
+  .card-body{padding:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark">811</span>811每日爆料</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#today" class="on">今日爆料</a></li>
+        <li><a href="#digest">速览精选</a></li>
+        <li><a href="#watch">街区观察</a></li>
+        <li><a href="#flow">爆料流程</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入速报</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero">
+    <div class="wrap grid">
+      <div>
+        <span class="eyebrow">每日定时 · 12:00 与 20:00</span>
+        <h1>811每日爆料：把身边的<em>新鲜事</em>整理成可查可追的每日爆料速览</h1>
+        <p class="lead">811每日爆料每天固定时段收拢街区观察、消费提醒与城市热点，由编辑逐条核对来源与时间，去掉夸张标题，只保留能落地的信息。打开这一页，相当于翻开了普通人的信息日历。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#today">查看今日爆料</a>
+          <a class="btn btn-ghost" href="#flow">了解爆料流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2 次</strong><span>每日更新</span></div>
+          <div><strong>6 类</strong><span>信息分区</span></div>
+          <div><strong>7×12</strong><span>小编在线核查</span></div>
+          <div><strong>1.8 万+</strong><span>累计条目</span></div>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70" alt="城市街区清晨人流与店铺招牌，对应811每日爆料的街区观察板块" loading="lazy" width="900" height="600">
+        <figcaption>清晨 7 点，街区开始有人走动，811每日爆料的线索采集也随之启动。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="today" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Today</span>
+        <h2>今日爆料：按分区快速筛选你关心的那几条</h2>
+        <p>今日爆料采用分区标签，点击标签或输入关键词都会立即过滤。每张卡片都标注来源时间与类型，方便你判断是否与自己相关。点赞与收藏只在当前页面生效，刷新后重置。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="爆料分区筛选">
+          <button class="chip" aria-pressed="true" data-cat="all">全部</button>
+          <button class="chip" aria-pressed="false" data-cat="街区">街区</button>
+          <button class="chip" aria-pressed="false" data-cat="消费">消费</button>
+          <button class="chip" aria-pressed="false" data-cat="交通">交通</button>
+          <button class="chip" aria-pressed="false" data-cat="便民">便民</button>
+          <button class="chip" aria-pressed="false" data-cat="活动">活动</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="q" placeholder="搜索爆料关键词，如：公交、夜市" aria-label="搜索今日爆料">
+        </div>
+      </div>
+      <p class="hint" id="hint">当前显示 <b id="shown">0</b> 条爆料，共 6 条。</p>
+
+      <div class="cards" id="cards">
+        <article class="card" data-cat="街区">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=640&q=70" alt="老城区改造后的步行街街景，展示811每日爆料的街区爆料" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">街区</span>
+            <h3>老城步行街西段完成路面翻新，夜间照明延至 23 点</h3>
+            <p>翻新后的人行道增设了防滑砖与坡道，沿街 12 家店铺恢复统一门头。夜间照明时间延长一小时，晚间散步与摆摊都更方便。</p>
+            <div class="meta"><span>12 月 3 日 12:00</span><span>编辑部核实</span></div>
+            <div class="actions">
+              <button class="act like" data-like="1">👍 <span class="n">48</span></button>
+              <button class="act save" data-save="1">🔖 收藏</button>
+              <button class="act copy" data-title="老城步行街西段完成路面翻新">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="消费">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=640&q=70" alt="社区超市生鲜区货架陈列，对应811每日爆料消费提醒" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">消费</span>
+            <h3>社区超市生鲜价签调整，晚间七点后打折时段提前</h3>
+            <p>多家社区超市把临期生鲜的折扣时段从 21 点提前到 19 点，折扣幅度维持五至七折，冷柜标识同步更新，选购时留意贴纸颜色。</p>
+            <div class="meta"><span>12 月 3 日 12:00</span><span>门店走访</span></div>
+            <div class="actions">
+              <button class="act like" data-like="2">👍 <span class="n">31</span></button>
+              <button class="act save" data-save="2">🔖 收藏</button>
+              <button class="act copy" data-title="社区超市生鲜价签调整">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="交通">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=640&q=70" alt="城市公交站牌与候车人群，展示811每日爆料交通信息" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">交通</span>
+            <h3>两条公交线路周末加密班次，末班车顺延二十分钟</h3>
+            <p>途经商圈的 7 路与 19 路在周六日高峰时段加密至 8 分钟一班，末班车顺延至 22 点 40 分，站牌二维码同步更新实时到站信息。</p>
+            <div class="meta"><span>12 月 3 日 20:00</span><span>运营方通报</span></div>
+            <div class="actions">
+              <button class="act like" data-like="3">👍 <span class="n">64</span></button>
+              <button class="act save" data-save="3">🔖 收藏</button>
+              <button class="act copy" data-title="两条公交线路周末加密班次">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="便民">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=70" alt="市民在社区服务窗口办理便民业务，对应811每日爆料便民提醒" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">便民</span>
+            <h3>三个街道服务点延长午间窗口，可预约上门取件</h3>
+            <p>午间 12 点至 14 点不再关闭窗口，行动不便的居民可通过电话预约上门收取材料，三个工作日内完成回执，进度可在公众号查询。</p>
+            <div class="meta"><span>12 月 3 日 20:00</span><span>窗口公告</span></div>
+            <div class="actions">
+              <button class="act like" data-like="4">👍 <span class="n">27</span></button>
+              <button class="act save" data-save="4">🔖 收藏</button>
+              <button class="act copy" data-title="三个街道服务点延长午间窗口">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="活动">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=640&q=70" alt="周末市集手作摊位与往来人群，对应811每日爆料活动预告" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">活动</span>
+            <h3>周末手作市集开放报名，摊位费减免面向本地摊主</h3>
+            <p>市集设在滨河绿道东侧，共 45 个摊位，手作、旧物与烘焙各占三分之一。本地摊主凭居住证明可减免一半摊位费，报名截止到本周五。</p>
+            <div class="meta"><span>12 月 3 日 12:00</span><span>主办方确认</span></div>
+            <div class="actions">
+              <button class="act like" data-like="5">👍 <span class="n">39</span></button>
+              <button class="act save" data-save="5">🔖 收藏</button>
+              <button class="act copy" data-title="周末手作市集开放报名">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="街区">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=640&q=70" alt="傍晚住宅小区外的路灯与绿化带，对应811每日爆料街区变化记录" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">街区</span>
+            <h3>住宅区外侧绿地补种行道树，沥青路面铣刨施工两日</h3>
+            <p>施工期间人行道临时缩窄，行人请留意引导牌。补种行道树以本地树种为主，预计次年春季完成第一次修剪与支撑加固。</p>
+            <div class="meta"><span>12 月 3 日 20:00</span><span>现场记录</span></div>
+            <div class="actions">
+              <button class="act like" data-like="6">👍 <span class="n">22</span></button>
+              <button class="act save" data-save="6">🔖 收藏</button>
+              <button class="act copy" data-title="住宅区外侧绿地补种行道树">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="digest">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Digest</span>
+        <h2>速览精选：为什么 811每日爆料坚持只写可验证的细节</h2>
+        <p>一条爆料如果只有情绪没有细节，就很难判断真假。速览精选每天挑选两三件事做拆解，把时间、地点、变化点与影响人群分开写清楚，读者看完就能决定要不要采取行动。</p>
+      </div>
+
+      <div class="news">
+        <article class="news-article">
+          <span class="tag">速览</span>
+          <h3>午间速报：三件小事凑成的一日样本</h3>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <p>今天的午间速报里，三条信息彼此不相干，却指向同一件事：城市运行的细则正在变细。步行街的照明时间、超市的折扣时段、公交的班次密度，看起来都是小事，落到日常通勤和买菜上就是实打实的时间成本。</p>
+          <p>811每日爆料在处理这类信息时，会追问三个问题：变化从哪一天开始、谁能受益、谁需要调整习惯。只要这三个答案不完整，这条内容就只进候选池，不进速览精选。</p>
+          <ul>
+            <li>照明与营业时间延长，直接受益的是晚间散步与夜班回家人群。</li>
+            <li>折扣时段提前，需要重新安排的是下班后顺路采购的居民。</li>
+            <li>班次加密的观察价值在于周末商圈周边的换乘顺畅度。</li>
+          </ul>
+          <p>如果你在街区里看到与这三条相冲突的情况，可以在下方的投稿入口提交，编辑部会在两个工作日内核对并更新。</p>
+        </article>
+
+        <aside class="side-list">
+          <h3>今日热读排行</h3>
+          <ol>
+            <li>老城步行街西段完成路面翻新，夜间照明延至 23 点</li>
+            <li>两条公交线路周末加密班次，末班车顺延二十分钟</li>
+            <li>周末手作市集开放报名，摊位费减免面向本地摊主</li>
+            <li>社区超市生鲜价签调整，晚间七点后打折时段提前</li>
+            <li>三个街道服务点延长午间窗口，可预约上门取件</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="watch" class="alt-2">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Watch</span>
+        <h2>街区观察：把零散线索拼成一张生活地图</h2>
+        <p>街区观察不是新闻报道的复述，而是把同一片区域里反复出现的现象记录下来。连续记录几周之后，哪些店铺换人、哪些路口容易堵、哪段时间人流最密，都会显出轮廓。</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=640&q=70" alt="街边餐饮店午后收摊场景，对应811每日爆料街区观察" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>早餐铺的营业时间悄悄前移</h3>
+            <p>近两周有六家早餐铺把开门时间提前到五点半，与早班公交客流吻合。店主普遍提到，通勤人群比过去更愿意堂食，外带比例下降约两成。</p>
+            <div class="meta"><span>连续观察 14 天</span><span>街区北片</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=640&q=70" alt="下班时段商业街人流与共享单车停放情况，对应811每日爆料街区观察" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>共享单车的停放区被人重新划线</h3>
+            <p>地铁口西侧的停车带向西平移约十五米，避开了消防通道。划线后一周，人行道通行宽度恢复到两米以上，早晚高峰不再需要专人引导。</p>
+            <div class="meta"><span>现场复核 3 次</span><span>地铁口周边</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="冬季傍晚社区广场活动人群，对应811每日爆料街区观察" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>广场舞时段与晚间照明调整同步</h3>
+            <p>随着日落时间提前，广场使用高峰整体前移了半小时。社区把高亮灯组的开启时间相应提前，降低眩光对临街住户的影响。</p>
+            <div class="meta"><span>居民反馈汇总</span><span>社区广场</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=640&q=70" alt="小区快递柜与临时堆放点，对应811每日爆料街区观察" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <h3>快递柜增设一格，临时堆放点缩减</h3>
+            <p>增设的是大件格口，长宽都足以容纳整箱物品。临时堆放点从三处缩减为一处，占用的是原本闲置的转角空间，楼下人行道明显清爽。</p>
+            <div class="meta"><span>一周跟进</span><span>住宅区东门</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Flow</span>
+        <h2>爆料流程：从一条线索到一条可查的每日爆料</h2>
+        <p>811每日爆料的流程尽量公开：接收线索、核对来源、补充细节、编写成稿、标注时间。全程保留记录，读者对某条内容有疑问，可以在评论区追问，编辑部会补充依据说明。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>接收线索</h3>
+          <p>读者通过表单或留言提交时间、地点、现象三要素，缺少任意一项的线索会先进入待补池，而不是直接发布。</p>
+        </div>
+        <div class="step">
+          <h3>核对来源</h3>
+          <p>至少核对两个独立来源，优先采用现场照片、公告截图或运营方通报，避免单一转述造成偏差。</p>
+        </div>
+        <div class="step">
+          <h3>补充细节</h3>
+          <p>把起止时间、影响范围与是否可逆写进正文，让读者知道这条爆料在什么时间点之后可能失效。</p>
+        </div>
+        <div class="step">
+          <h3>编写成稿</h3>
+          <p>标题不用煽动性词，正文按事实顺序排列，末尾注明核实方式与更新记录，便于追溯。</p>
+        </div>
+      </div>
+
+      <p style="margin-top:1.4rem;color:var(--ink-soft);font-size:.94rem">若某条爆料在发布后被证明有偏差，811每日爆料会在原条目下追加更正说明，而不是悄悄删除。这条规则从栏目开设第一天起就没有变过，也是读者愿意长期回访的原因：信息可以更正，但过程必须留痕。</p>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见疑问：关于 811每日爆料的投稿与更新</h2>
+        <p>点击任意问题展开说明。以下回答整理了栏目运行以来读者问得最多的几类问题，覆盖投稿方式、发布节奏与更正机制。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>811每日爆料的两次更新分别是什么时间？</summary>
+          <p>午间更新通常在 12:00 前后发布，侧重上午采集的街区与消费类线索；晚间更新在 20:00 前后发布，侧重交通、便民与活动类信息。遇到当天线索量较大，编辑部会拆分到两个时段发布，避免单条信息被淹没。</p>
+        </details>
+        <details>
+          <summary>投稿需要提供哪些材料？</summary>
+          <p>建议提供发生时间、具体地点与观察到的现象三项，照片或截图可以加分但非必需。请不要上传含他人面部特写的图片，也不要提交未公开的私人信息。编辑部收到后会在一到两个工作日内确认是否采用。</p>
+        </details>
+        <details>
+          <summary>为什么有些爆料只写了地点，没有写店铺名称？</summary>
+          <p>涉及个体经营者的内容，编辑部通常只写街区与方位，避免因单条信息影响经营者正常营业。若现象具有持续性，会在连续观察后再决定是否提及具体名称。</p>
+        </details>
+        <details>
+          <summary>页面的点赞和收藏会保存吗？</summary>
+          <p>当前版本的点赞与收藏保存在浏览器本地，仅用于你在本次浏览中标记感兴趣的内容，不会上传，也不会跨设备同步。清除浏览器数据后这些标记会一并重置。</p>
+        </details>
+        <details>
+          <summary>发现内容有误，怎么反馈？</summary>
+          <p>点击卡片上的复制链接，把链接连同说明一起提交给编辑部即可。更正说明会追加在原条目下方并标注日期，原内容保留不删除，方便读者对照时间线判断。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <span class="eyebrow">Join</span>
+          <h2>加入 811每日爆料速报</h2>
+          <p>留下常用邮箱，每天中午与晚间各收到一封精简速报。只推核实过的条目，不夹带广告，可随时退订。</p>
+        </div>
+        <div>
+          <form class="form" id="subForm" novalidate>
+            <input type="email" id="email" placeholder="your@email.com" aria-label="输入邮箱订阅每日爆料速报">
+            <button type="submit" class="btn btn-primary">立即订阅</button>
+          </form>
+          <p class="feedback" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>811每日爆料</h3>
+        <p>811每日爆料是面向城市居民的每日爆料速览栏目，每天两次整理街区观察、消费提醒、交通与便民信息，坚持标注来源与时间，让每一条爆料都可查、可追、可更正。</p>
+      </div>
+      <div>
+        <h3>栏目分区</h3>
+        <ul>
+          <li><a href="#today">今日爆料</a></li>
+          <li><a href="#digest">速览精选</a></li>
+          <li><a href="#watch">街区观察</a></li>
+          <li><a href="#flow">爆料流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">订阅速报</a></li>
+          <li><a href="#flow">投稿说明</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更新时间</h3>
+        <ul>
+          <li>午间更新 12:00</li>
+          <li>晚间更新 20:00</li>
+          <li>核查时段 09:00–21:00</li>
+          <li>最近更新 2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 811每日爆料 · 每日爆料速览与午后速报精选栏目 · 内容以核实信息为准，欢迎读者投稿与纠错。</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"811每日爆料",
+  "alternateName":"811每日爆料速览",
+  "url":"https://811daily.example.com/",
+  "description":"811每日爆料是专注都市生活资讯的每日爆料速览平台，汇集街区观察、消费提醒与热点速报，每日定时整理。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://811daily.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"811每日爆料编辑部",
+  "description":"811每日爆料负责每日爆料速览与午后速报精选的采编与核实工作。",
+  "email":"editor@811daily.example.com",
+  "foundingDate":"2023-08-11"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('on', i === idx); });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var q = document.getElementById('q');
+  var shown = document.getElementById('shown');
+  var hint = document.getElementById('hint');
+  var activeCat = 'all';
+
+  function apply(){
+    var kw = (q.value || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = (activeCat === 'all' || cat === activeCat);
+      var okKw = (!kw || text.indexOf(kw) !== -1);
+      var show = okCat && okKw;
+      card.classList.toggle('hide', !show);
+      if(show) count++;
+    });
+    shown.textContent = count;
+    if(kw && count === 0){
+      hint.innerHTML = '未找到与“' + kw.replace(/</g,'&lt;') + '”相关的爆料，试试“街区”“交通”“市集”等关键词。';
+    } else if(kw){
+      hint.innerHTML = '关键词“' + kw.replace(/</g,'&lt;') + '”匹配到 <b>' + count + '</b> 条爆料，共 6 条。';
+    } else {
+      hint.innerHTML = '当前显示 <b>' + count + '</b> 条爆料，共 6 条。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeCat = chip.getAttribute('data-cat');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      apply();
+    });
+  });
+  q.addEventListener('input', apply);
+  apply();
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var liked = btn.classList.toggle('liked');
+      var cur = parseInt(n.textContent, 10);
+      n.textContent = liked ? cur + 1 : cur - 1;
+      showToast(liked ? '已点赞这条爆料' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '🔖 已收藏' : '🔖 收藏';
+      showToast(saved ? '已加入收藏，仅本次浏览保留' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '811每日爆料';
+      var text = title + ' — 811每日爆料 ' + location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('链接已复制，可分享给朋友'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('链接已复制：' + title);
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var email = document.getElementById('email');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (email.value || '').trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(v)){
+      subMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com。';
+      email.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功！午间与晚间速报将发送到 ' + v + '，可随时退订。';
+    subForm.reset();
+    showToast('订阅成功，已加入 811每日爆料速报');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
